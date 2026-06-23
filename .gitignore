@@ -1,0 +1,15 @@
+# Jupyter Notebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Copy/backup notebooks
+* - Copy.ipynb
+*Copy.ipynb
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environments / IDEs
+.vscode/
+.idea/
